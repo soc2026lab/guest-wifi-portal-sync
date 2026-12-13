@@ -1,0 +1,5 @@
+services:
+  sync:
+    build: .
+    env_file: .env.production
+    restart: unless-stopped
