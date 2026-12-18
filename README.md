@@ -11,3 +11,4 @@ It runs with docker compose on the network services host:
 All environment variables come from `.env.production`, which compose loads
 through `env_file`. The property list and the sync interval are set there too.
 Check the container log with `docker compose logs -f sync` after a deployment.
+Last reviewed: 2026-12-18
